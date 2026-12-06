@@ -175,3 +175,13 @@ textarea{min-height:130px;resize:vertical}
 @media (max-width:880px){.mobile-book{display:flex}body.has-mbook{padding-bottom:78px}}
 .visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-width:880px){.hero .art svg{height:250px;width:100%}.hero .art{border-radius:22px}}
+
+.booking-cta{padding:clamp(28px,5vw,56px) clamp(22px,4vw,48px);text-align:center;background:var(--paper)}
+.booking-cta h2{margin-bottom:.35em}
+.booking-cta .lead-s{color:var(--muted);max-width:32em;margin:0 auto 1.4em}
+.booking-cta .btn{min-width:min(100%,16rem)}
+.booking-cta .hint{margin:16px 0 0;font-size:.95rem;color:var(--muted)}
+.booking-steps-mini{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:left;margin:28px auto 0;max-width:42rem}
+.booking-steps-mini div{background:var(--ivory);border-radius:14px;padding:14px 16px;font-size:.95rem}
+.booking-steps-mini strong{display:block;margin-bottom:2px}
+@media (max-width:880px){.booking-steps-mini{grid-template-columns:1fr}}
