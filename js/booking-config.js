@@ -12,4 +12,4 @@
            used for the plain "Book now" links.
    4) Leave empty ``       -> "Book now" goes to the Contact page (no online booking yet)
    ============================================================ */
-window.BOOKING = `https://evanzhou16-lang.github.io/opc-dryrun-studio/demo-booking/`;
+window.BOOKING = `https://wrenandlacquertest.setmore.com`;
